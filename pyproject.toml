@@ -1,0 +1,18 @@
+[project]
+name = "kgchbkup"
+version = "0.1.0"
+description = "Check if backup is correctly done"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "polars>=1.33.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.405",
+    "ruff>=0.12.12",
+]
+
+[project.scripts]
+kgchbkup = "main:main"
